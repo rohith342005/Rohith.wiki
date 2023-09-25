@@ -1,5 +1,5 @@
 Hello, my name is Rohith METI
-and I'm an A and R branch student from
+and I'm an AUTOMATION and ROBOTICS branch student from
 KLE Technological University, Hubballi, India
 
 
